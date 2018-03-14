@@ -5,6 +5,7 @@ In command prompt of Matlab execute:
 2. Execute demo* command to execute the code ( as suggested by quiz instructions )
 3. Execute below code in command prompt to get function call hierarchy
 
+>     p = profile('info')
 >     numEvents = size(p.FunctionHistory,2);
 >
 >     for n = 1:numEvents
