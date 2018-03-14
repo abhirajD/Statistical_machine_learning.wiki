@@ -3,11 +3,7 @@
 Got the following Function tree using a simple string matching script.
 
 ```sh
-# Function Tree
-
-Got the following Function tree using a simple string matching script.
-
-`    |updatesoftwarepath.m
+    |updatesoftwarepath.m
         -function updatesoftwarepath;
     SMLalgorithms/
         smlutilities/
@@ -60,7 +56,7 @@ Got the following Function tree using a simple string matching script.
         |demolinear.m
             -function demolinear
         |objfunction.m
-            -function [objfunctionval,predicterrormx,predictedresponses] = objfunction(xvector,constants,thedata)`
+            -function [objfunctionval,predicterrormx,predictedresponses] = objfunction(xvector,constants,thedata)
 ```
 
 Couple of things I've noted through this exercise:
