@@ -21,3 +21,7 @@ In command prompt of Matlab execute:
 
 I got these details from below link:
 https://www.mathworks.com/help/matlab/ref/profile.html
+
+#### UPDATE:
+Here are [profile_logs](https://github.com/abhirajD/Statistical_machine_learning/blob/master/Research/profile_log.txt).
+
