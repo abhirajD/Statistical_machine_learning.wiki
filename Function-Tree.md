@@ -100,3 +100,4 @@ def list_files(startpath):
             
 list_files('.')
 ```
+EDIT: Python is so awesome :P
