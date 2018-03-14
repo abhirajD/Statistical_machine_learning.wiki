@@ -1,6 +1,7 @@
 In command prompt of Matlab execute:
 
-1. profile on -history
+1. On Command Prompt:
+>     profile on -history
 2. Execute demo* command to execute the code ( as suggested by quiz instructions )
 3. Execute below code in command prompt to get function call hierarchy
 
