@@ -65,7 +65,9 @@ Couple of things I've noted through this exercise:
 * Next step should be to discuss an approach which will help us extract information about the flow of the code.
 * One idea is to run the code in `debug` mode and write down a list of all the functions we come accross and their order.
 
-<Ritesh: Debug / trace output is the right way in my understanding as well. Similar way is Profiling code, where it just output all function call hierarchy and time taken by each. I know how to do these in Python, not sure about Matlab. Let me check.> 
+<Ritesh: Debug / trace output is the right way in my understanding as well. Similar way is Profiling code, where it just output all function call hierarchy and time taken by each. I know how to do these in Python, not sure about Matlab. Let me check.
+I created a [page](https://github.com/abhirajD/Statistical_machine_learning/wiki/Profiling-Matlab) with instructions to profile matlab.
+> 
 
 ### Code used to generate this tree
 
